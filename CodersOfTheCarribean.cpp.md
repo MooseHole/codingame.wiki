@@ -1,3 +1,7 @@
+# Coders of the Caribbean
+[Contest](https://www.codingame.com/contests/coders-of-the-caribbean)
+[Source code](https://github.com/MooseHole/codingame/blob/master/Contests/CodersOfTheCaribbean.cpp)
+
 ## Main
 * Each round
   * Update entities
