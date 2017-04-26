@@ -36,10 +36,10 @@
 ### Entity
 Base class used for the elements in the game
 `int id` A unique identifier supplied by the referee or the simulation.  
-`Location location` The location of this entity.  
-`bool updated` If false after all updates from the referee, this entity should be removed.  
+`Location location` The location of this Entity.  
+`bool updated` If false after all updates from the referee, this Entity should be removed.  
 `string type` MINE, CANNONBALL, BARREL, or SHIP.  Used for identifying the child class' type.  
-`int arg1, arg2, arg3, arg4` The default arguments supplied by the referee for each entity.  
+`int arg1, arg2, arg3, arg4` The default arguments supplied by the referee for each Entity.  
 ### Mine : Entity
 `int timeToDestruction` Number of turns until a Cannonball hits this mine.  
 `bool blocker` Not used.  
