@@ -13,7 +13,7 @@
       * All ships should target Whale
   * Project the best path to each Ship's target
   * Run simulations with each permutation of Moves for my Ships using:
-    * `pathMove` Follow the Ship's path
+    * `pathMove` Follow the Ship's path, and afterward use `evadeMove`, which sets Speed to 2 and turns at random
     * WAIT
     * `shootMove` Shoot Cannonball at closest Ship, or aim at the vertical center of the map
     * `defaultMove` Drop Mine if it will hit a following enemy Ship, or shoot Cannonball at the closest Ship, or move at speed 1
