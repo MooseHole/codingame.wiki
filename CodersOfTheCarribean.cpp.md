@@ -29,11 +29,12 @@
  A hexagon on the grid.  
 `int x, y`
 ### Move
-`int entityId` The id of the entity (ship) that is doing the action.  
+`int entityId` The id of the Ship that is doing the action.  
 `string action` The action (PORT, FASTER, FIRE, etc.).  
 `Location target` The target of a FIRE action.  
 `string comment` The comment to display when executing this move.  
 ### Entity
+Base class used for the elements in the game
 `int id` A unique identifier supplied by the referee or the simulation.  
 `Location location` The location of this entity.  
 `bool updated` If false after all updates from the referee, this entity should be removed.  
