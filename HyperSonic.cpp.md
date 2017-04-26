@@ -1,3 +1,7 @@
+# Hypersonic
+[Contest](https://www.codingame.com/contests/hypersonic)  
+[Source code](https://github.com/MooseHole/codingame/blob/master/Contests/HyperSonic.cpp)
+
 updateThreats:
 	Cascade: Update bombs to the lowest amount of time left that will hit them
 	Threaten: Update tiles to the time left of each bomb that will hit them
