@@ -34,7 +34,7 @@
 `Location target` The target of a FIRE action.  
 `string comment` The comment to display when executing this move.  
 ### Entity
-Base class used for the elements in the game
+Base class used for the elements in the game  
 `int id` A unique identifier supplied by the referee or the simulation.  
 `Location location` The location of this Entity.  
 `bool updated` If false after all updates from the referee, this Entity should be removed.  
