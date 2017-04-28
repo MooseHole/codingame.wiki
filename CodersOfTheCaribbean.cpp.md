@@ -58,7 +58,7 @@ Base class used for the elements in the game
 `Location tempBow` The potential location of the bow of this Ship while detecting collisions.  
 `Location tempStern` The potential location of the stern of this Ship while detecting collisions.  
 `int tempHeading` The potential heading of this Ship while detecting collisions.  
-`bool collisionDetected` True if a collision was detected.  When true, do not update real values to temp values, and set the speed to 0.
+`bool collisionDetected` True if a collision was detected.  When true, do not update real values to temp values, and set the speed to 0.  
 `map<int, string> path` The generated path to a selected target.  map<Turn, Move>.  
 `bool usingPath` True if the Ship should be simulated as following its path.  
 ### ShipPather
