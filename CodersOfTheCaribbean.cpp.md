@@ -73,3 +73,23 @@ Keeps track of everything.  Copies are made in which simulations are run.  Those
 `map<int, Entity*> entities` All of the Entities.  Should have probably made separate containers for each of the 4 types.  
 `int totalScore` Used in simulations to figure out which simulation run is best.  
 `vector<Move> trialMoves` The proposed moves to output.  These will be projected to other moves in simulation.  
+
+## Scoring Features
+Win  `1000000`  
+Lose  `-1000000`  
+Each of my ships alive `1000`  
+Each of my rum `100`
+Rum on Honey `1000`
+On edge `0 //-1`
+On hard edge `0 //-3`
+Each enemy ship alive `0 //-1`
+Each enemy rum `-10`
+1 hex between my ships `-100`
+2 hexes between my ships `-5`
+Each hex beyond 5 between my ships `-6`
+Each of my ship heading differences `0`
+Distance from closest barrel `-10`
+Each of my ships at speed 0 `-1`
+Each remaining barrel `0`
+Each hex away from Blood `-10`
+Each rum collected this run `10`
